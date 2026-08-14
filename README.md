@@ -22,20 +22,24 @@ A polished, professional Ludo game built with **Jetpack Compose** and **Kotlin**
 ### Running the App
 1. Clone this repository:
    ```bash
-   git clone https://github.com/YOUR_USERNAME/LudoGame.git
+   git clone https://github.com/devaprasanth1311-lang/Initial-Release-of-Ludo-Royale.git
    ```
 2. Open the project in **Android Studio**.
 3. Connect your physical Android device or use an emulator.
 4. Click the **Run** button (green play icon).
 
-## 📲 Installation (IzzyOnDroid)
+## 📲 Installation & Download
 
-Ludo Royale is designed to be FOSS (Free and Open Source Software). You can download the latest APK directly from the **Releases** section of this repository or install it via the **IzzyOnDroid** repository once listed.
+Ludo Royale is designed to be FOSS (Free and Open Source Software). You can install it in two ways:
 
-1. Download the `.apk` file from [GitHub Releases](https://github.com/YOUR_USERNAME/LudoGame/releases).
+### 1. GitHub Releases (Direct Download)
+You can download the latest `.apk` file directly from the [GitHub Releases](https://github.com/devaprasanth1311-lang/Initial-Release-of-Ludo-Royale/releases) section.
+1. Download the `.apk` file.
 2. Open the file on your Android device.
 3. Allow installation from "Unknown Sources" if prompted.
-4. Enjoy Ludo Royale!
+
+### 2. IzzyOnDroid
+Ludo Royale is compatible with the **IzzyOnDroid** FOSS repository. Once listed, you can install and receive automatic updates through the IzzyOnDroid repo using clients like Neo Store or F-Droid.
 
 ## 🛠️ Built With
 - **Kotlin** - Primary programming language.
@@ -44,4 +48,4 @@ Ludo Royale is designed to be FOSS (Free and Open Source Software). You can down
 - **Kotlin Coroutines** - Asynchronous task management.
 
 ## 📄 License
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+This project is licensed under the MIT License.
